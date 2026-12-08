@@ -2,8 +2,8 @@
 
 A Python CLI tool that converts long test recordings into event-based video clips with structured metadata for faster debugging and QA workflows.
 
-## Project Status
-All phases completed (0-5). This repository demonstrates a full QA tooling pipeline from manual event segmentation to log-driven automation, with comprehensive testing and deterministic fixture generation.
+## Project status
+This portfolio CLI supports manual event segmentation and log-driven event extraction, with deterministic sample data and automated checks. The advanced HTML preview experience and bug-tracker traceability links remain deferred.
 
 ## Why This Matters for QA
 This tool transforms lengthy test recordings into focused, event-level artifacts that accelerate:
@@ -32,23 +32,21 @@ graph TD
     L --> N[HTML Dashboard]
 ```
 
-## Requirements
+## Requirements and installation
+
 - Python 3.10+
 - `ffmpeg` installed and available on `PATH`
 
-## Install
 ```bash
+git clone https://github.com/jlh28145/qa-event-artifact-generator.git
+cd qa-event-artifact-generator
+python3 -m venv .venv
+source .venv/bin/activate
 python -m pip install -e .
+qa-event-artifact-generator --help
 ```
 
-## Requirements
-- Python 3.10+
-- `ffmpeg` installed and available on `PATH`
-
-## Install
-```bash
-python -m pip install -e .
-```
+The examples below use synthetic fixtures and can be run without employer data.
 
 ## Workflow: Before vs After
 
@@ -203,5 +201,3 @@ pytest
 - PyPI packaging and distribution ✓
 - GitHub Actions CI/CD pipeline ✓
 
-## Resume Summary
-**QA Event Artifact Generator** - Python CLI tool for automated video segmentation and metadata generation. Built end-to-end QA workflow tooling with FFmpeg integration, log parsing, and comprehensive testing. Demonstrates engineering discipline through deterministic fixture generation and clean architecture.
